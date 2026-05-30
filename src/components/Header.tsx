@@ -27,35 +27,36 @@ const Header = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center text-sm">
             <div className="flex items-center space-x-4">
-              <div className="flex items-center space-x-2">
-                <Phone className="h-4 w-4" />
-                <span>0108300000</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Mail className="h-4 w-4" />
-                <span>info@abukeansinvestment.co.ke</span>
-              </div>
-            </div>
-            <div className="hidden sm:block">
-              <span>Licensed & Insured | 24/7 Emergency Service</span>
+              
             </div>
           </div>
         </div>
       </div>
 
       {/* Main header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-0 sm:px-0 lg:px-0">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center">
-            <img 
-              src="/images/logo.jpg" 
-              alt="Abukeans Investment Ltd" 
-              className="h-16 w-auto"
-            />
-          </div>
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/logo.jpg"
+                alt="Abukeans Investment Ltd"
+                className="h-16 w-auto"
+                   />
 
+         <div className="flex flex-col leading-tight">
+               <span className="text-lg font-bold">
+                Abukeans
+               </span>
+
+               <span className="text-medium text-gray-700 font-medium">
+                Investment Ltd
+              </span>
+        </div>
+            </div>
+          </div>
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
+          <nav className="hidden md:flex space-x-14">
             <a href="#home" className="text-gray-700 dark:text-gray-300 hover:text-amber-800 dark:hover:text-amber-800 font-medium transition-colors">Home</a>
             <a href="#about" className="text-gray-700 dark:text-gray-300 hover:text-amber-800 dark:hover:text-amber-800 font-medium transition-colors">About Us</a>
             <a href="#services" className="text-gray-700 dark:text-gray-300 hover:text-amber-800 dark:hover:text-amber-800 font-medium transition-colors">Services</a>
@@ -112,6 +113,7 @@ const Header = () => {
           </div>
         )}
       </div>
+      
     </header>
   );
 };
